@@ -15,19 +15,22 @@ function Login() {
   const [infoMsg, setInfoMsg] = useState('');
   const [enviando, setEnviando] = useState(false);
 
-  const validarFormulario = () => {
-    const emailLimpio = email.trim();
-    if (!emailLimpio || !emailLimpio.includes('@')) {
-      return 'Ingresá un correo electrónico válido.';
-    }
-    if (!password || password.length < 6) {
-      return 'La contraseña debe tener al menos 6 caracteres.';
-    }
-    if (modoRegistro && nombre.trim().length < 2) {
-      return 'Ingresá tu nombre para registrarte.';
-    }
-    return '';
-  };
+const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+const validarFormulario = () => {
+  const emailLimpio = email.trim();
+  if (!emailLimpio || !emailRegex.test(emailLimpio)) {
+    return 'Ingresá un correo electrónico válido.';
+  }
+  if (!password || password.length < 6) {
+    return 'La contraseña debe tener al menos 6 caracteres.';
+  }
+  if (modoRegistro && nombre.trim().length < 2) {
+    return 'Ingresá tu nombre para registrarte.';
+  }
+
+  return '';
+};
 
   const handleSubmit = async (e) => {
     e.preventDefault();
