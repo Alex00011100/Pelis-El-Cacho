@@ -39,6 +39,7 @@ function App() {
             <Route path="/admin/usuarios" element={<AdminUsuarios />} />
             <Route path="/admin/peliculas" element={<AdminPeliculas />} />
           </Route>
+          <Route path="*" element={<Navigate to="/catalogo" replace />} />
         </Routes>
       </main>
       <Footer />
