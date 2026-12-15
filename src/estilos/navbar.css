@@ -1,0 +1,129 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #14171f;
+  border-bottom: 1px solid #2a303c;
+  padding: 0.3rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.navbar__marca {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.navbar__logo {
+  display: block;
+  flex-shrink: 0;
+  height: 80px;
+  max-height: 80px;
+  width: auto;
+  max-width: 220px;
+  border-radius: 6px;
+  object-fit: contain;
+}
+
+.navbar__marca:focus-visible {
+  outline: 2px solid #e50914;
+  outline-offset: 2px;
+}
+
+.navbar__lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+}
+
+.navbar__item {
+  display: flex;
+  align-items: center;
+}
+
+.navbar__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: #d6dce6;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 0.45rem 0.75rem;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar__link:hover {
+  background-color: #222733;
+  color: #ffffff;
+}
+
+.navbar__link--destacado {
+  background-color: #e50914;
+  color: #ffffff;
+}
+
+.navbar__link--destacado:hover {
+  background-color: #c40812;
+  color: #ffffff;
+}
+
+.navbar__opciones-btn,
+.navbar__opciones-btn:link,
+.navbar__opciones-btn:visited {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  margin-left: 1.25rem;
+  border-radius: 8px;
+  background-color: #2b2f3a;
+  border: 1px solid #525866;
+  color: #cbd5e1;
+  font-size: 1.25rem;
+  line-height: 1;
+  text-decoration: none;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.navbar__opciones-btn:hover {
+  background-color: #3a3f4d;
+  border-color: #9ca3af;
+  color: #f1f5f9;
+}
+
+.navbar__opciones-btn svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+@media (max-width: 640px) {
+  .navbar {
+    justify-content: center;
+    padding: 0.65rem 1rem;
+  }
+
+  .navbar__lista {
+    justify-content: center;
+    gap: 0.4rem 0.6rem;
+  }
+
+  .navbar__link {
+    font-size: 0.875rem;
+    padding: 0.4rem 0.6rem;
+  }
+}

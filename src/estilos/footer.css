@@ -1,0 +1,44 @@
+.footer {
+  background-color: #14171f;
+  border-top: 1px solid #2a303c;
+  padding: 1rem 1.5rem;
+  color: #cbd5e1;
+  margin-top: auto;
+}
+
+.footer__contenido {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+}
+
+.footer__texto,
+.footer__docente {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.footer__texto strong {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.footer__docente {
+  color: #94a3b8;
+}
+
+@media (max-width: 640px) {
+  .footer {
+    padding: 0.9rem 1rem;
+  }
+
+  .footer__contenido {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+}

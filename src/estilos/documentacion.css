@@ -1,0 +1,149 @@
+.doc-page {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3.5rem;
+  color: #f1f5f9;
+}
+
+.doc-header {
+  margin-bottom: 2rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.doc-header h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+.doc-header p {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 720px;
+}
+
+.doc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.doc-card {
+  background: #121620;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.28);
+}
+
+/* La primera tarjeta ocupa todo el ancho arriba para destacar la arquitectura */
+.doc-card:first-child {
+  grid-column: 1 / -1;
+}
+
+.doc-card h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.doc-card h2::before {
+  content: '';
+  display: inline-block;
+  width: 4px;
+  height: 1.15rem;
+  border-radius: 999px;
+  background: #e50914;
+  flex-shrink: 0;
+}
+
+.doc-card p {
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.doc-card ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.doc-card li::marker {
+  color: #e50914;
+}
+
+.doc-card strong {
+  color: #f8fafc;
+  font-weight: 600;
+}
+
+.doc-card code {
+  background: rgba(229, 9, 20, 0.12);
+  border: 1px solid rgba(229, 9, 20, 0.28);
+  color: #fda4af;
+  padding: 0.12rem 0.42rem;
+  border-radius: 6px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.86em;
+}
+.doc-banner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 1.75rem;
+  padding: 0.75rem;
+}
+
+.doc-banner img {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  height: auto;
+  max-height: 220px;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+  .doc-banner {
+    margin-bottom: 1.35rem;
+  }
+
+  .doc-banner img {
+    max-width: 190px;
+    max-height: 175px;
+  }
+}
+@media (max-width: 768px) {
+  .doc-page {
+    padding: 1.5rem 1rem 2.75rem;
+  }
+
+  .doc-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .doc-card {
+    padding: 1.25rem;
+  }
+}

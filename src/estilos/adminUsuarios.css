@@ -1,0 +1,107 @@
+.admin-tabla-wrap {
+  overflow-x: auto;
+  background-color: #16181d;
+  border: 1px solid #282c36;
+  border-radius: 12px;
+}
+
+.admin-tabla {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.94rem;
+}
+
+.admin-tabla th,
+.admin-tabla td {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid #232730;
+}
+
+.admin-tabla th {
+  color: #9ca3af;
+  font-weight: 600;
+  background-color: #121418;
+}
+
+.admin-tabla tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.admin-tabla__vacia {
+  text-align: center;
+  color: #9ca3af;
+  padding: 1.5rem;
+}
+
+.admin-badge-vos {
+  margin-left: 0.4rem;
+  font-size: 0.75rem;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  background-color: rgba(59, 130, 246, 0.2);
+  color: #93c5fd;
+}
+
+.admin-select-rol {
+  padding: 0.35rem 0.6rem;
+}
+
+.admin-estado {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.admin-estado--activo {
+  background-color: rgba(34, 197, 94, 0.15);
+  color: #4ade80;
+}
+
+.admin-estado--inactivo {
+  background-color: rgba(239, 68, 68, 0.15);
+  color: #f87171;
+}
+
+.admin-btn-accion {
+  padding: 0.4rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #3f4656;
+  background-color: #242936;
+  color: #f3f4f6;
+  cursor: pointer;
+  font-size: 0.86rem;
+}
+
+.admin-btn-accion:hover:not(:disabled) {
+  background-color: #32394b;
+}
+
+.admin-btn-accion:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.admin-tabla-barra {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 0.75rem;
+}
+
+.admin-btn-volver {
+  padding: 0.45rem 0.9rem;
+  border-radius: 8px;
+  border: 1px solid #e50914;
+  background-color: #e50914;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.admin-btn-volver:hover {
+  background-color: #e50914;
+  border-color: #e50914;
+}
